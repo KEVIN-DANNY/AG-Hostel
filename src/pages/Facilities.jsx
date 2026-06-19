@@ -25,9 +25,9 @@ const facilities = [
 
 export default function Facilities() {
   return (
-    <section className="max-w-6xl mx-auto px-6 md:px-10 py-16 md:py-24">
+    <section className="max-w-6xl mx-auto px-4 sm:px-6 md:px-10 py-12 sm:py-16 md:py-24">
       <SectionLabel>Facilities</SectionLabel>
-      <h1 className="font-serif font-bold text-4xl md:text-5xl text-ink mt-4 max-w-xl leading-tight">
+      <h1 className="font-serif font-bold text-3xl sm:text-4xl md:text-5xl text-ink mt-4 max-w-xl leading-tight">
         Everything you need, taken care of.
       </h1>
       <p className="text-muted mt-4 max-w-xl">
@@ -35,7 +35,7 @@ export default function Facilities() {
         resting.
       </p>
 
-      <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-x-10 gap-y-12 mt-16">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-x-8 sm:gap-x-10 gap-y-10 sm:gap-y-12 mt-12 sm:mt-16">
         {facilities.map(({ icon: Icon, title, body }) => (
           <div key={title}>
             <Icon className="text-terracotta" />

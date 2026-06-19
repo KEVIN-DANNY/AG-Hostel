@@ -11,7 +11,7 @@ export function SectionLabel({ children, className = "" }) {
 
 export function PrimaryButton({ to, href, children, className = "" }) {
   const cls =
-    "inline-flex items-center justify-center gap-2 bg-terracotta hover:bg-terracotta-dark text-white text-sm font-semibold px-6 py-3 rounded-full transition-colors " +
+    "inline-flex items-center justify-center gap-2 bg-terracotta hover:bg-terracotta-dark active:bg-terracotta-dark text-white text-sm font-semibold px-6 py-3.5 min-h-[48px] rounded-full transition-colors touch-manipulation w-full sm:w-auto " +
     className;
   if (href) {
     return (
@@ -29,7 +29,7 @@ export function PrimaryButton({ to, href, children, className = "" }) {
 
 export function GhostButton({ to, href, children, className = "" }) {
   const cls =
-    "inline-flex items-center justify-center gap-2 border border-terracotta text-terracotta hover:bg-terracotta hover:text-white text-sm font-semibold px-6 py-3 rounded-full transition-colors " +
+    "inline-flex items-center justify-center gap-2 border border-terracotta text-terracotta hover:bg-terracotta hover:text-white active:bg-terracotta active:text-white text-sm font-semibold px-6 py-3.5 min-h-[48px] rounded-full transition-colors touch-manipulation w-full sm:w-auto " +
     className;
   if (href) {
     return (

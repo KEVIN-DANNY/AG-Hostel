@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import MobileCallBar from "./components/MobileCallBar";
 import Home from "./pages/Home";
 import Rooms from "./pages/Rooms";
 import Facilities from "./pages/Facilities";
@@ -14,6 +15,7 @@ function Layout({ children }) {
       <Navbar />
       <main className="flex-1">{children}</main>
       <Footer />
+      <MobileCallBar />
     </div>
   );
 }

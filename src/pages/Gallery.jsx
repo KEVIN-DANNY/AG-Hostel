@@ -35,16 +35,16 @@ const images = [
 
 export default function Gallery() {
   return (
-    <section className="max-w-6xl mx-auto px-6 md:px-10 py-16 md:py-24">
+    <section className="max-w-6xl mx-auto px-4 sm:px-6 md:px-10 py-12 sm:py-16 md:py-24">
       <SectionLabel>Gallery</SectionLabel>
-      <h1 className="font-serif font-bold text-4xl md:text-5xl text-ink mt-4">
+      <h1 className="font-serif font-bold text-3xl sm:text-4xl md:text-5xl text-ink mt-4">
         A look around the home.
       </h1>
       <p className="text-muted mt-4 max-w-xl">
         Quiet rooms, warm meals and corners to study or rest. Illustrations of our spaces.
       </p>
 
-      <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-7 mt-14">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5 sm:gap-7 mt-10 sm:mt-14">
         {images.map((img) => (
           <figure
             key={img.src}

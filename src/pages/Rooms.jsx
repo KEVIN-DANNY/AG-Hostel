@@ -12,7 +12,7 @@ const features = [
 
 function RoomCard({ title, description, price }) {
   return (
-    <Card className="p-8 flex flex-col">
+    <Card className="p-6 sm:p-8 flex flex-col">
       <h3 className="font-serif text-2xl text-ink">{title}</h3>
       <p className="text-sm text-muted mt-2 leading-relaxed">{description}</p>
 
@@ -32,7 +32,7 @@ function RoomCard({ title, description, price }) {
 
       <a
         href="tel:+919994251021"
-        className="mt-8 w-full inline-flex items-center justify-center gap-2 bg-terracotta hover:bg-terracotta-dark text-white text-sm font-semibold px-6 py-3 rounded-full transition-colors"
+        className="mt-8 w-full inline-flex items-center justify-center gap-2 bg-terracotta hover:bg-terracotta-dark active:bg-terracotta-dark text-white text-sm font-semibold px-6 py-3.5 min-h-[48px] rounded-full transition-colors touch-manipulation"
       >
         <PhoneIcon /> Call to Book
       </a>
@@ -42,16 +42,16 @@ function RoomCard({ title, description, price }) {
 
 export default function Rooms() {
   return (
-    <section className="max-w-6xl mx-auto px-6 md:px-10 py-16 md:py-24">
+    <section className="max-w-6xl mx-auto px-4 sm:px-6 md:px-10 py-12 sm:py-16 md:py-24">
       <SectionLabel>Rooms & Pricing</SectionLabel>
-      <h1 className="font-serif font-bold text-4xl md:text-5xl text-ink mt-4">
+      <h1 className="font-serif font-bold text-3xl sm:text-4xl md:text-5xl text-ink mt-4">
         Simple, fair pricing.
       </h1>
       <p className="text-muted mt-4 max-w-xl">
         All rooms come furnished. Pricing includes meals and basic amenities — no hidden fees.
       </p>
 
-      <div className="grid md:grid-cols-2 gap-8 mt-14">
+      <div className="grid md:grid-cols-2 gap-6 sm:gap-8 mt-10 sm:mt-14">
         <RoomCard
           title="Shared Room"
           description="A comfortable shared space with fellow residents — ideal for students and short stays."

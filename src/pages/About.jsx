@@ -27,10 +27,10 @@ const testimonials = [
 export default function About() {
   return (
     <>
-      <section className="max-w-6xl mx-auto px-6 md:px-10 py-16 md:py-24 grid md:grid-cols-2 gap-14 items-start">
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 md:px-10 py-12 sm:py-16 md:py-24 grid md:grid-cols-2 gap-10 sm:gap-14 items-start">
         <div>
           <SectionLabel>About Us</SectionLabel>
-          <h1 className="font-serif font-bold text-4xl md:text-5xl text-ink mt-4 leading-tight">
+          <h1 className="font-serif font-bold text-3xl sm:text-4xl md:text-5xl text-ink mt-4 leading-tight">
             A trusted home for women in Madurai.
           </h1>
           <p className="text-ink/75 mt-6 leading-relaxed">
@@ -45,7 +45,7 @@ export default function About() {
           </p>
         </div>
 
-        <div className="bg-cream-dark border border-ink/10 rounded-2xl p-10 flex flex-col gap-8">
+        <div className="bg-cream-dark border border-ink/10 rounded-2xl p-7 sm:p-10 flex flex-col gap-7 sm:gap-8">
           {stats.map((s) => (
             <div key={s.label}>
               <p className="font-serif font-bold text-terracotta text-5xl">{s.value}</p>
@@ -61,12 +61,12 @@ export default function About() {
         </div>
       </section>
 
-      <section className="max-w-6xl mx-auto px-6 md:px-10 pb-20 md:pb-28">
-        <h2 className="font-serif font-bold text-3xl md:text-4xl text-ink">What residents say</h2>
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 md:px-10 pb-14 sm:pb-20 md:pb-28">
+        <h2 className="font-serif font-bold text-2xl sm:text-3xl md:text-4xl text-ink">What residents say</h2>
 
-        <div className="grid md:grid-cols-3 gap-7 mt-12">
+        <div className="grid md:grid-cols-3 gap-5 sm:gap-7 mt-8 sm:mt-12">
           {testimonials.map((t) => (
-            <div key={t.name} className="bg-white border border-ink/10 rounded-2xl p-8">
+            <div key={t.name} className="bg-white border border-ink/10 rounded-2xl p-6 sm:p-8">
               <QuoteIcon className="text-terracotta" />
               <p className="text-ink/85 mt-4 leading-relaxed">{t.quote}</p>
               <p className="text-sm text-muted mt-5">— {t.name}</p>

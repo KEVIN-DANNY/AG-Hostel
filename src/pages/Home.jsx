@@ -37,17 +37,17 @@ export default function Home() {
               "repeating-linear-gradient(45deg, #A0522D 0, #A0522D 1px, transparent 1px, transparent 28px)",
           }}
         />
-        <div className="relative max-w-6xl mx-auto px-6 md:px-10 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
+        <div className="relative max-w-6xl mx-auto px-4 sm:px-6 md:px-10 py-14 sm:py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
           <div>
             <SectionLabel>KK Nagar, Madurai</SectionLabel>
-            <h1 className="font-serif font-bold text-4xl md:text-6xl text-ink mt-4 leading-[1.05]">
+            <h1 className="font-serif font-bold text-3xl sm:text-4xl md:text-6xl text-ink mt-4 leading-[1.08]">
               Safe. Comfortable. <span className="text-terracotta">Yours.</span>
             </h1>
-            <p className="text-ink/75 mt-6 text-lg max-w-md leading-relaxed">
+            <p className="text-ink/75 mt-5 sm:mt-6 text-base sm:text-lg max-w-md leading-relaxed">
               A secure haven for working women and students in the heart of Madurai — where good
               food, clean rooms, and genuine care come together.
             </p>
-            <div className="flex flex-wrap gap-4 mt-8">
+            <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mt-7 sm:mt-8">
               <PrimaryButton to="/rooms">View Rooms</PrimaryButton>
               <GhostButton href="tel:+919994251021">
                 <PhoneIcon /> Call Us Now
@@ -59,15 +59,15 @@ export default function Home() {
       </section>
 
       {/* Why AG Hostel */}
-      <section className="max-w-6xl mx-auto px-6 md:px-10 py-16 md:py-24">
-        <h2 className="font-serif font-bold text-3xl md:text-4xl text-ink text-center">
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 md:px-10 py-12 sm:py-16 md:py-24">
+        <h2 className="font-serif font-bold text-2xl sm:text-3xl md:text-4xl text-ink text-center">
           Why AG Hostel
         </h2>
         <p className="text-muted text-center mt-3">
           The small things that make a hostel feel like home.
         </p>
 
-        <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-10 mt-14">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 sm:gap-10 mt-10 sm:mt-14">
           {whyUs.map(({ icon: Icon, title, body }) => (
             <div key={title} className="text-center md:text-left">
               <Icon className="text-terracotta mx-auto md:mx-0" />
@@ -79,7 +79,7 @@ export default function Home() {
       </section>
 
       {/* Trusted home */}
-      <section className="max-w-6xl mx-auto px-6 md:px-10 py-16 md:py-24 grid md:grid-cols-2 gap-12 items-center">
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 md:px-10 py-12 sm:py-16 md:py-24 grid md:grid-cols-2 gap-10 sm:gap-12 items-center">
         <div>
           <h2 className="font-serif font-bold text-3xl md:text-4xl text-ink leading-tight">
             A trusted home in Madurai
@@ -93,8 +93,8 @@ export default function Home() {
             Read more about us →
           </Link>
         </div>
-        <div className="bg-cream-dark rounded-2xl border border-ink/10 p-10 text-center">
-          <p className="font-serif font-bold text-terracotta text-7xl">
+        <div className="bg-cream-dark rounded-2xl border border-ink/10 p-8 sm:p-10 text-center">
+          <p className="font-serif font-bold text-terracotta text-6xl sm:text-7xl">
             4.4<span className="text-3xl text-terracotta/70">/5</span>
           </p>
           <p className="text-sm text-muted mt-3">across 100+ resident reviews</p>
@@ -102,9 +102,9 @@ export default function Home() {
       </section>
 
       {/* CTA banner */}
-      <section className="max-w-6xl mx-auto px-6 md:px-10 pb-20 md:pb-28">
-        <div className="bg-cream-dark border border-ink/10 rounded-3xl px-8 py-14 text-center">
-          <h2 className="font-serif font-bold text-3xl md:text-4xl text-ink">
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 md:px-10 pb-14 sm:pb-20 md:pb-28">
+        <div className="bg-cream-dark border border-ink/10 rounded-3xl px-5 sm:px-8 py-10 sm:py-14 text-center">
+          <h2 className="font-serif font-bold text-2xl sm:text-3xl md:text-4xl text-ink">
             Looking for a room this month?
           </h2>
           <p className="text-muted mt-3">Call us to check availability and arrange a visit.</p>

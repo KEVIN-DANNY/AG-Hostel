@@ -4,11 +4,20 @@
 
 html {
   scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
   background-color: #F5F0EA;
   color: #2E2620;
+  overflow-x: hidden;
+}
+
+/* Reserve space for the mobile sticky call bar */
+@media (max-width: 767px) {
+  main {
+    padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+  }
 }
 
 /* Visible keyboard focus for accessibility */
